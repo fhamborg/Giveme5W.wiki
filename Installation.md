@@ -1,7 +1,7 @@
 # Ubuntu
 Before installing any python packages from the requirements.txt, run
 ```
-sudo apt install swig3.0
+sudo apt install swig3.0 gcc python3-dev
 ```
 
 # Mac OSX (10.12.3 Sierra)
