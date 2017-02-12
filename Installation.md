@@ -1,5 +1,5 @@
 # General
-Download `http://nlp.stanford.edu/software/stanford-ner-2015-12-09.zip`and place he extracted contents in `.../Giveme5W/extractor/resources`
+Download [this Stanford NER model](http://nlp.stanford.edu/software/stanford-ner-2015-12-09.zip) and place he extracted contents in `.../Giveme5W/extractor/resources`
 
 # Ubuntu
 Before installing any python packages from the requirements.txt, run
