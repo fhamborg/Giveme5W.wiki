@@ -1,3 +1,6 @@
+# General
+Download `http://nlp.stanford.edu/software/stanford-ner-2015-12-09.zip`and place 
+
 # Ubuntu
 Before installing any python packages from the requirements.txt, run
 ```
