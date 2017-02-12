@@ -1,14 +1,2 @@
 # Mac OSX (10.12.3 Sierra)
-```
-brew install python3.6
-```
-- Install xcode via appstore, 
-- sudo xcodebuild -license
-- Install Macports: https://www.macports.org/install.php
-- git clone git@github.com:jimwhite/bllip-parser.git --branch BLLIP_FOR_MACOS
-- cd bllip-parser
-- Follow instructions from Makefile.mac
-- Didn't work 
-- Cloned the original repo again https://github.com/BLLIP/bllip-parser
-- Followed this: https://github.com/BLLIP/bllip-parser/issues/19#issuecomment-229971838
-- Worked :-)
+There are some issues ([Stackoverflow](https://stackoverflow.com/questions/24728405/error-compiling-the-bllip-parser-for-mac), [BLLIP-Github](https://github.com/BLLIP/bllip-parser/issues/19)) with the installation of the python package `blipparser`. We haven't been able to figure out how to compile the underlying C-code properly. Currently, we installed a Vagrant VM that contains a headless Ubuntu and configured IntelliJ / PyCharm for [remote development](https://blog.jetbrains.com/pycharm/2015/03/feature-spotlight-python-remote-development-with-pycharm/).
