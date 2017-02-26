@@ -18,3 +18,4 @@ You might need to install pip3 and in case the Ubuntu distribution cannot locate
 sudo apt install python3-setuptools
 sudo easy_install3 pip
 ```
+Then follow the [Ubuntu installation instructions](#Ubuntu).
