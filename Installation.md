@@ -4,7 +4,7 @@ Download [this Stanford NER model](http://nlp.stanford.edu/software/stanford-ner
 # Ubuntu
 Before installing any python packages from the requirements.txt, run
 ```
-sudo apt install swig3.0 gcc python3-dev 
+sudo apt install swig3.0 gcc python3-dev libssl-dev
 ```
 You also need to install Java, if you don't have it yet
 ```
